@@ -64,6 +64,17 @@ header[data-testid="stHeader"] { background: transparent; }
 [data-testid="stSelectbox"] [role="group"] { background: var(--white) !important; border: 2px solid var(--ink) !important; border-radius: 6px !important; }
 [data-testid="stExpander"] details { background: var(--white); border: 2px solid var(--line); border-radius: 8px; }
 
+/* ---- keep text dark even when the phone is in dark mode ---- */
+[data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p,
+[data-testid="stRadio"] label, [data-testid="stRadio"] label p,
+[data-testid="stSelectbox"] label, [data-testid="stSelectbox"] p,
+[data-testid="stSelectbox"] input, [data-testid="stSelectbox"] [role="group"] *,
+[data-testid="stFileUploader"] label, [data-testid="stFileUploader"] small,
+[data-testid="stFileUploaderDropzone"] *, [data-testid="stCaptionContainer"],
+[data-testid="stAlert"] p { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; }
+[data-testid="stSelectbox"] input { opacity: 1 !important; }
+[data-testid="stFileUploaderDropzone"] button { background: var(--white) !important; }
+
 /* ---- result tag ---- */
 .tag { background: var(--white); border: 3px solid var(--ink); border-radius: 10px; padding: 1.1rem 1.2rem 1rem;
   box-shadow: 6px 6px 0 var(--ink); margin: 1rem 6px 1.2rem 0; position: relative; }
