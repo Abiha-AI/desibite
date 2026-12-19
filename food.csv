@@ -1,0 +1,10 @@
+dish,serving,calories,protein,carbs,fat,source
+Beef Biryani,1 plate / 350g,515,25.2,44.8,23.8,Verified - MyNetDiary
+Chicken Karahi,1 bowl / 250g,350,30,10,20,Verified - Kaggle Indian food nutrition dataset
+Daal Tadka,1 bowl / 200g,290,17,38,9,Verified - USDA FoodData Central (FDC 2707427)
+Seekh Kebab,2 pieces / 150g,277,16.7,20,16.7,Verified - MyNetDiary (Aliyans)
+Garlic Naan,1 piece / 110g,270,5.2,34.3,12.4,Verified - HealthifyMe Nutrifacts
+Halwa Puri,1 puri + halwa / 180g,550,10.3,64.8,27.8,Verified - Arise App
+Potato Samosa,85g serving,260,5,30,12,Verified - Nutrition label
+Gulab Jamun,2 pieces / 100g,306,7,43,13,Verified - Kaggle Indian food nutrition dataset
+Doodh Patti Chai,1 cup / 200ml,159,5.9,20,6.7,Verified - Arise App
