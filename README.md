@@ -255,11 +255,22 @@ DesiBite is a **hackathon prototype**. Nutrition values are approximate estimate
 
 ---
 
-## 👩‍💻 Author
+## 👥 Team & Credits
 
-Built by **Abiha Jaffery** ([@Abiha-AI](https://github.com/Abiha-AI)) — BSc AI student at UET Lahore.
-Connect on [LinkedIn](https://www.linkedin.com/in/abiha-jaffery/) or explore more projects on [GitHub](https://github.com/Abiha-AI?tab=repositories).
+DesiBite was built by a **6-member team** for the **PalAngels Midterm Hackathon** — led by **Abiha Jaffery**.
 
+| Team Member | Role |
+|---|---|
+| **Abiha Jaffery** ([@Abiha-AI](https://github.com/Abiha-AI)) | **Team Leader** — project coordination & development |
+| **Laiba Abdul Samad** | Presentation slides & pitch deck design |
+| **Rabia Iftikhar** | Nutrition data collection & sources research |
+| **Noor Fatima** | Food image research & sourcing |
+| **Saira Khalid** | App testing & quality assurance |
+| **Aliza Zahid** | Live pitch & demo presentation to the judges |
+
+Huge thanks to the whole team — every role, from gathering verified nutrition data to testing and presenting, made DesiBite possible.
+
+📫 **Team Leader contact:** [LinkedIn](https://www.linkedin.com/in/abiha-jaffery/) · [GitHub](https://github.com/Abiha-AI)
 ## 📄 License
 
 This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
