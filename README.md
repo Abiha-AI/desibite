@@ -262,7 +262,7 @@ DesiBite was built by a **6-member team** for the **PalAngels Midterm Hackathon*
 | Team Member | Role |
 |---|---|
 | **Abiha Jaffery** ([@Abiha-AI](https://github.com/Abiha-AI)) | **Team Leader** — project coordination & development |
-| **Laiba Abdul Samad** | Presentation slides & pitch deck design |
+| **Laiba Abdul Samad** ([@laiba](https://github.com/laibaabdulsammad-cpu)| Presentation slides & pitch deck design |
 | **Rabia Iftikhar** | Nutrition data collection & sources research |
 | **Noor Fatima** | Food image research & sourcing |
 | **Saira Khalid** | App testing & quality assurance |
