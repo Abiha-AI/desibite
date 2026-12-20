@@ -55,13 +55,13 @@ A Pakistani food nutrition explorer powered by zero-shot CLIP image recognition 
 
 ## ✨ Features
 
-- **📷 Meal photo recognition (zero-shot CLIP)** — upload a JPG/PNG meal photo or use your device's live camera. CLIP compares the photo against text prompts for every dish in `food.csv` and returns its top 3 guesses with confidence percentages.
-- **✅ Human-in-the-loop confirmation** — you confirm which guess is right before seeing nutrition numbers. If none match (or if recognition is unavailable), you can pick the dish manually from a dropdown.
-- **⚖️ Three portion sizes** — Small (`0.75×`), Medium (`1.0×`) and Large (`1.5×`) multipliers scale calories and macros instantly.
-- **🏷️ Nutrition result card** — shows calories, % of a reference 2,000 kcal day, painted protein / carbs / fat bars, serving size and the data source.
-- **🥊 Side-by-side dish comparison** — compare any two different dishes on a shared macro-bar scale, see which one gets the **"Lighter"** sticker, and read a plain-language verdict.
-- **🎨 Desi signboard design** — truck-art inspired teal/yellow/pink/red palette, Urdu header (**دیسی بائٹ**) with Noto Nastaliq font, and custom CSS that keeps text readable even when your phone is in dark mode.
-- **➕ Easy to extend** — add a new row to `food.csv` and both the dropdowns and the CLIP text prompts pick it up automatically. No model retraining required.
+- **📷 Meal photo recognition (zero-shot CLIP)**: upload a JPG/PNG meal photo or use your device's live camera. CLIP compares the photo against text prompts for every dish in `food.csv` and returns its top 3 guesses with confidence percentages.
+- **✅ Human-in-the-loop confirmation**: you confirm which guess is right before seeing nutrition numbers. If none match (or if recognition is unavailable), you can pick the dish manually from a dropdown.
+- **⚖️ Three portion sizes**: Small (`0.75×`), Medium (`1.0×`) and Large (`1.5×`) multipliers scale calories and macros instantly.
+- **🏷️ Nutrition result card**: shows calories, % of a reference 2,000 kcal day, painted protein / carbs / fat bars, serving size and the data source.
+- **🥊 Side-by-side dish comparison**: compare any two different dishes on a shared macro-bar scale, see which one gets the **"Lighter"** sticker, and read a plain-language verdict.
+- **🎨 Desi signboard design**: truck-art inspired teal/yellow/pink/red palette, Urdu header (**دیسی بائٹ**) with Noto Nastaliq font, and custom CSS that keeps text readable even when your phone is in dark mode.
+- **➕ Easy to extend**: add a new row to `food.csv` and both the dropdowns and the CLIP text prompts pick it up automatically. No model retraining required.
 
 ---
 
