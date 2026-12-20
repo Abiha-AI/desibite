@@ -42,13 +42,13 @@ A Pakistani food nutrition explorer powered by zero-shot CLIP image recognition 
 -->
 
 <p align="center">
-<img src="assets/laptop-view.png" alt="DesiBite nutrition result on laptop" width="900" />
+  <img src="assets/laptop-view.png.JPG" alt="DesiBite nutrition result on laptop" width="900" />
 </p>
 
 <p align="center">
-<img src="assets/phone-photo.png" alt="DesiBite on phone — photo nutrition result" width="270" />
-&nbsp;&nbsp;
-<img src="assets/phone-compare.png" alt="DesiBite on phone — dish comparison" width="270" />
+  <img src="assets/phone-photo.png.jpeg" alt="DesiBite on phone — photo nutrition result" width="270" />
+  &nbsp;&nbsp;
+  <img src="assets/phone-compare.png.jpeg" alt="DesiBite on phone — dish comparison" width="270" />
 </p>
 
 ---
